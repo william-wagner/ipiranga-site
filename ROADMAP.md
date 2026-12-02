@@ -112,8 +112,8 @@ Comparação de 04/11 a 23/11 (depois das mudanças de 03/11) com 15/10 a 03/11.
   contaria visualizações falsas).
 - [x] **Dimensões personalizadas** (Administrador → Definições personalizadas), escopo evento: `local`,
   `item` e `secao`. Sem isso os parâmetros não aparecem nos relatórios.
-- [ ] **Eventos-chave**: `clique_whatsapp` e `generate_lead` já marcados (conferido em 24/11/2026); falta
-  marcar `clique_telefone`.
+- [x] **Eventos-chave**: `clique_whatsapp` e `generate_lead` (conferido em 24/11/2026) e `clique_telefone`
+  (marcado em 02/12/2026; conta como evento principal só a partir dessa data).
 - [x] Retenção de dados em 14 meses; Search Console vinculado (03/11/2026).
 - [ ] **Página de política de privacidade** (LGPD), com link no rodapé: quem é a empresa (controladora) e o
   contato para falar de dados pessoais; que o site usa cookies do Google Analytics para medir visitas,
