@@ -27,8 +27,8 @@ Situação em 28/10/2026: o site novo está no ar em https://ipirangaredutores.c
 - [ ] **Página `/pecas-e-acoplamentos/`** (branch `pecas-e-acoplamentos`, 24/11/2026): publicada no código, com
   título "Acoplamentos e peças para redutores em BH", lista de peças unificada com o card da home e link "Peças e
   acoplamentos" na seção Produtos. Depois de juntar na `main`, **atualizar a pilha `site-ipiranga`** (o 301 de
-  `/pecas-e-acoplamentos/` saiu de `infra/site.yaml`), pedir indexação no Search Console e confirmar com a
-  Ludmila se vendem acoplamentos usados e se há outros tipos além dos elásticos/flexíveis.
+  `/pecas-e-acoplamentos/` saiu de `infra/site.yaml`) e pedir indexação no Search Console. Conferido com a
+  Ipiranga em 02/12/2026: vendem acoplamentos usados e só trabalham com elásticos e flexíveis (texto já certo).
 - [ ] **Decidir sobre Usados** (Peças já decidido acima): em 24/11/2026 a busca "acoplamento" já somava 185 impressões em 20 dias
   (posição 4,7, nenhum clique), mais "acoplamentos industriais" e "acoplamento industrial"; pesa a favor de
   publicar `/pecas-e-acoplamentos/`. Antes, eram 19 impressões; conferir no Search Console
