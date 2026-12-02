@@ -24,11 +24,11 @@ Situação em 28/10/2026: o site novo está no ar em https://ipirangaredutores.c
 - [ ] **Search Console** depois da publicação: pedir indexação de `/produtos/conimax/`, `/manutencao/`,
   `/empresa/`, `/aplicacoes/`, `/produtos/` e do artigo; reenviar o sitemap; acompanhar em 4 a 6 semanas a
   busca "conimax" e as páginas antigas (`/redutor-de-velocidade-bh/`, `/2014/11/05/motorredutor-conimax/`).
-- [ ] **Página `/pecas-e-acoplamentos/`** (branch `pecas-e-acoplamentos`, 24/11/2026): publicada no código, com
-  título "Acoplamentos e peças para redutores em BH", lista de peças unificada com o card da home e link "Peças e
-  acoplamentos" na seção Produtos. Depois de juntar na `main`, **atualizar a pilha `site-ipiranga`** (o 301 de
-  `/pecas-e-acoplamentos/` saiu de `infra/site.yaml`) e pedir indexação no Search Console. Conferido com a
-  Ipiranga em 02/12/2026: vendem acoplamentos usados e só trabalham com elásticos e flexíveis (texto já certo).
+- [x] **Página `/pecas-e-acoplamentos/`** no ar em 02/12/2026: título "Acoplamentos e peças para redutores em BH",
+  lista de peças unificada com o card da home e link "Peças e acoplamentos" na seção Produtos. Branch juntada na
+  `main`, pilha `site-ipiranga` atualizada (saiu o 301 da página; parâmetros mantidos, `Fase = 3`) e indexação
+  pedida no Search Console. Conferido com a Ipiranga: vendem acoplamentos usados e só trabalham com elásticos e
+  flexíveis. Acompanhar em 4 a 6 semanas os cliques em "acoplamento" e "acoplamentos industriais".
 - [ ] **Decidir sobre Usados** (Peças já decidido acima): em 24/11/2026 a busca "acoplamento" já somava 185 impressões em 20 dias
   (posição 4,7, nenhum clique), mais "acoplamentos industriais" e "acoplamento industrial"; pesa a favor de
   publicar `/pecas-e-acoplamentos/`. Antes, eram 19 impressões; conferir no Search Console
