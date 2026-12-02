@@ -1,7 +1,7 @@
 ---
 titulo: "Peças e acoplamentos"
 tituloSeo: "Acoplamentos e peças para redutores em BH"
-descricao: "Acoplamentos industriais WEG-CESTARI e peças de reposição para redutores em Belo Horizonte: coroas, roscas sem-fim, eixos, engrenagens, rolamentos, retentores e óleo fracionado. Enviamos para todo o Brasil."
+descricao: "Acoplamentos industriais Acriflex e peças de reposição para redutores em Belo Horizonte: coroas, roscas sem-fim, eixos, engrenagens, rolamentos, retentores e óleo fracionado. Enviamos para todo o Brasil."
 imagem: "/images/empresa/pecas-e-acoplamentos.jpg"
 ---
 
@@ -9,7 +9,7 @@ Vendemos acoplamentos industriais e peças de reposição para redutores e motor
 
 ## Acoplamentos industriais
 
-Trabalhamos com a linha de acoplamentos WEG-CESTARI, novos e usados, incluindo acoplamentos elásticos e flexíveis.
+Trabalhamos com a linha de acoplamentos Acriflex, novos e usados, incluindo acoplamentos elásticos e flexíveis.
 
 A escolha do acoplamento depende do torque que ele vai transmitir e do diâmetro do furo dos eixos. No eixo de saída do redutor, onde o torque é maior, os acoplamentos elásticos são os mais indicados, porque absorvem variações de carga e oscilações e protegem o redutor e o motor.
 
