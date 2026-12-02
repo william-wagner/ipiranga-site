@@ -29,6 +29,16 @@ Situação em 28/10/2026: o site novo está no ar em https://ipirangaredutores.c
   `main`, pilha `site-ipiranga` atualizada (saiu o 301 da página; parâmetros mantidos, `Fase = 3`) e indexação
   pedida no Search Console. Conferido com a Ipiranga: vendem acoplamentos usados e só trabalham com elásticos e
   flexíveis. Acompanhar em 4 a 6 semanas os cliques em "acoplamento" e "acoplamentos industriais".
+- [ ] **Acoplamentos Acriflex** (02/12/2026): as páginas Peças e acoplamentos e Aplicações passaram a citar a linha
+  Acriflex no lugar de WEG-CESTARI, e a reindexação das duas foi pedida no Search Console. Só uma frase por página
+  não basta para aparecer em buscas como "acoplamento Acriflex". Antes de escrever mais, perguntar à Ipiranga
+  (Ludmila):
+  - a Ipiranga é **revendedora autorizada Acriflex**? Se for, dizer isso no site, como já é feito com a WEG-CESTARI
+    (e conferir se a Acriflex tem regras para o uso da marca ou do selo);
+  - quais **modelos e tipos de acoplamento Acriflex** a Ipiranga vende (novos e usados).
+  Com as respostas: criar um trecho "Acoplamentos Acriflex em BH" em `src/content/paginas/pecas-e-acoplamentos.md`,
+  com os modelos, e citar Acriflex no `tituloSeo` ou num subtítulo. Não pôr no site modelo ou parceria que não
+  tenha sido confirmado. Acompanhar a busca "acriflex" no Search Console em 3 a 4 semanas.
 - [ ] **Decidir sobre Usados** (Peças já decidido acima): em 24/11/2026 a busca "acoplamento" já somava 185 impressões em 20 dias
   (posição 4,7, nenhum clique), mais "acoplamentos industriais" e "acoplamento industrial"; pesa a favor de
   publicar `/pecas-e-acoplamentos/`. Antes, eram 19 impressões; conferir no Search Console
